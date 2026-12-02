@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-27T17:05:35.761Z",
+  "generated": "2026-12-02T02:39:14.408Z",
   "actions": {
     "step-security/harden-runner": [
       {
@@ -42,44 +42,44 @@
     ],
     "jdx/mise-action": [
       {
-        "version": "90f833d396d0cc3674b631d2d225e306476c303a",
-        "sha": "90f833d396d0cc3674b631d2d225e306476c303a",
-        "integrity": "sha256-904f4345d4d64284d877497c31d62f1343f3402e6f867ec85689843f8f56e08e",
+        "version": "924e7c586e33d7d4bae9c14e26c5d22e2beb6e78",
+        "sha": "924e7c586e33d7d4bae9c14e26c5d22e2beb6e78",
+        "integrity": "sha256-a46b7ce924a469104b356d1880a0cdb0cd52fd3d631bb8630fb2e3946223c0ae",
         "dependencies": []
       }
     ],
     "calibreapp/image-actions": [
       {
-        "version": "9d037c06280028c110ff61c433ad4dc7d33c3c43",
-        "sha": "9d037c06280028c110ff61c433ad4dc7d33c3c43",
-        "integrity": "sha256-c03a1fb8316eb1bd2f2c4c01caf568ddb829cbb92c77df0fc2ec2b66667522a8",
+        "version": "761ca74da1e23f79c4892b4311e153f2d93780eb",
+        "sha": "761ca74da1e23f79c4892b4311e153f2d93780eb",
+        "integrity": "sha256-e046efdbf3f3b1df16bb1dc5ec1d3e293ca52ce1b4d59a795f1631387a096b8e",
         "dependencies": []
       }
     ],
     "github/codeql-action/upload-sarif": [
       {
-        "version": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
-        "sha": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
-        "integrity": "sha256-a345b3ba44e889c81d57339e079a00b060d0edc632aa73a5f087aff1ad8e490c",
+        "version": "33d7b85da1a04171e211befe2c739303b9a4c066",
+        "sha": "33d7b85da1a04171e211befe2c739303b9a4c066",
+        "integrity": "sha256-e64743d82547fdf9590b5df72cefdd738e99e84871faf1fdceadd91f0a0f0c51",
         "dependencies": []
       },
       {
-        "version": "1bd86f2fdb4b86187fa4059f16f31a3202acc9ea",
-        "sha": "1bd86f2fdb4b86187fa4059f16f31a3202acc9ea",
-        "integrity": "sha256-5446086f1017afc8a16865476cf79f267f0e69a853467b07b04beaabe6418bba",
+        "version": "915412ff23e8b7659517e607487dbeae018f2934",
+        "sha": "915412ff23e8b7659517e607487dbeae018f2934",
+        "integrity": "sha256-dbbf7b2243c4e825d5b92a823e5f46bc240cbeb3e50dd6a4782833b823d3f81b",
         "dependencies": []
       }
     ],
     "zizmorcore/zizmor-action": [
       {
-        "version": "45d7276c9ca790aabd705e31ca99c6185c3e76dd",
-        "sha": "45d7276c9ca790aabd705e31ca99c6185c3e76dd",
-        "integrity": "sha256-112b144a8f9c2da297be0a16c5b09aecb7e2d6e5b1ee9324028b15cc945c2a01",
+        "version": "1b4550e929643b8b26a62303c6bd64814271a4f1",
+        "sha": "1b4550e929643b8b26a62303c6bd64814271a4f1",
+        "integrity": "sha256-5305cfd7263499224c87848758d31fd2e09d5cc635e64863b3bbb9a4d75caf7f",
         "dependencies": [
           {
-            "ref": "github/codeql-action/upload-sarif@9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
-            "sha": "9b3254085494b55a0f7c4c2b3d2d52cc712ce370",
-            "integrity": "sha256-a345b3ba44e889c81d57339e079a00b060d0edc632aa73a5f087aff1ad8e490c"
+            "ref": "github/codeql-action/upload-sarif@33d7b85da1a04171e211befe2c739303b9a4c066",
+            "sha": "33d7b85da1a04171e211befe2c739303b9a4c066",
+            "integrity": "sha256-e64743d82547fdf9590b5df72cefdd738e99e84871faf1fdceadd91f0a0f0c51"
           }
         ]
       }
@@ -94,9 +94,9 @@
     ],
     "sigstore/cosign-installer": [
       {
-        "version": "756fe2d284c7292c4e9b62c8a28f1e5629c59532",
-        "sha": "756fe2d284c7292c4e9b62c8a28f1e5629c59532",
-        "integrity": "sha256-e2cddf469cd12bcdcd00c7e7962babe9094ccc764655de4c7c07dadb0aae2059",
+        "version": "881c63bd87e38389154debd8331404ce7ca8a3ab",
+        "sha": "881c63bd87e38389154debd8331404ce7ca8a3ab",
+        "integrity": "sha256-4447fd0554eeed3e10c49f73b4abc0e5f01f0355970c52de9800057303cc543d",
         "dependencies": []
       }
     ],
@@ -263,9 +263,9 @@
     ],
     "chainguard-dev/actions/setup-gitsign": [
       {
-        "version": "d496b2ab65497cac13d77ccd5038b8aae7e8c43b",
-        "sha": "d496b2ab65497cac13d77ccd5038b8aae7e8c43b",
-        "integrity": "sha256-61ccbbc8ad52cfbbbfc722577d852c9a0e53e2f5172b91ae635c021902fbe53d",
+        "version": "2993c8809dbe6a42dd25a9029084911611d971d2",
+        "sha": "2993c8809dbe6a42dd25a9029084911611d971d2",
+        "integrity": "sha256-3d078bbf6f099c6a9e69c108d87bd810a03acf275aeb41275f8b60d063235644",
         "dependencies": []
       }
     ],

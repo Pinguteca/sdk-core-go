@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generated": "2026-12-02T02:39:14.408Z",
+  "generated": "2026-12-13T09:47:53.210Z",
   "actions": {
     "step-security/harden-runner": [
       {
-        "version": "aebdcf6156ab6691adf63218240e476564a1ed4c",
-        "sha": "aebdcf6156ab6691adf63218240e476564a1ed4c",
-        "integrity": "sha256-1d98e5bc8a7d12833929cd16debfd9025e984748431c5dd6df9fe9570c923b93",
+        "version": "a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
+        "sha": "a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
+        "integrity": "sha256-8e495cdafbac4203124213eb9451640e212277787dfc984beac0fca9aae2a065",
         "dependencies": []
       }
     ],
@@ -42,9 +42,9 @@
     ],
     "jdx/mise-action": [
       {
-        "version": "924e7c586e33d7d4bae9c14e26c5d22e2beb6e78",
-        "sha": "924e7c586e33d7d4bae9c14e26c5d22e2beb6e78",
-        "integrity": "sha256-a46b7ce924a469104b356d1880a0cdb0cd52fd3d631bb8630fb2e3946223c0ae",
+        "version": "7e2b3c3d1450331892809a84e22e30e3f52c1e92",
+        "sha": "7e2b3c3d1450331892809a84e22e30e3f52c1e92",
+        "integrity": "sha256-11574b6decd06eb31e3cf7d23defa72a2ac4900d21e934730defd3758085c2e2",
         "dependencies": []
       }
     ],
@@ -86,9 +86,9 @@
     ],
     "reviewdog/action-actionlint": [
       {
-        "version": "ae857e78c1b42b3d0a49637181b09d3d56d402b4",
-        "sha": "ae857e78c1b42b3d0a49637181b09d3d56d402b4",
-        "integrity": "sha256-e59025e6790c4eb04c0a2dd64b6b49a2ab5dd8b9ec7731b18ae0de5aaa506177",
+        "version": "21b0d2b49e827194ccb5d015624c00b5a84c093b",
+        "sha": "21b0d2b49e827194ccb5d015624c00b5a84c093b",
+        "integrity": "sha256-e8045ab264f6d6c4c25751de26cfe1e8b830864b909515459992b56c64e7a969",
         "dependencies": []
       }
     ],
@@ -255,17 +255,17 @@
     ],
     "actions/setup-node": [
       {
-        "version": "949feb2413d6458794dcd2491c4babbbce0c15c1",
-        "sha": "949feb2413d6458794dcd2491c4babbbce0c15c1",
-        "integrity": "sha256-fb9d410de60555a0468c6520684b9f66bddc53f33a2b81c1745cd12a24606aef",
+        "version": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+        "sha": "8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce",
+        "integrity": "sha256-d76999940ba965ad21c7322d6dd9d65052b620f6979a3157314103f23b0c62c3",
         "dependencies": []
       }
     ],
     "chainguard-dev/actions/setup-gitsign": [
       {
-        "version": "2993c8809dbe6a42dd25a9029084911611d971d2",
-        "sha": "2993c8809dbe6a42dd25a9029084911611d971d2",
-        "integrity": "sha256-3d078bbf6f099c6a9e69c108d87bd810a03acf275aeb41275f8b60d063235644",
+        "version": "c66754a60e304cf975e46082140547262fbe76f4",
+        "sha": "c66754a60e304cf975e46082140547262fbe76f4",
+        "integrity": "sha256-24ed677f6993c6b8f1b6d7cdc9eab72c52994b86afa77c462f1116e9e2cde185",
         "dependencies": []
       }
     ],

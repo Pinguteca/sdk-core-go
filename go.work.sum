@@ -3,6 +3,8 @@ cloud.google.com/go/compute/metadata v0.3.0/go.mod h1:zFmK7XCadkQkj6TtorcaGlCW1h
 github.com/Pinguteca/sdk-core-go v0.1.0/go.mod h1:c4s948y4EhukYJOvaE66EVwX9RDedHsx6/yBb2zSz5A=
 github.com/Pinguteca/sdk-core-go/breaker v0.1.0/go.mod h1:2agF6q8w/HA2ahuiIQTe3neZuiwOf4u01tLw//vItTQ=
 github.com/Pinguteca/sdk-core-go/otel v0.0.1/go.mod h1:kiaR60SPDf1Kk71H449GITN82AopaCNT05EFPcRXgBo=
+github.com/coder/websocket v1.8.15 h1:6B2JPeOGlpff2Uz6vOEH1Vzpi0iUz20A+lPVhPHtNUA=
+github.com/coder/websocket v1.8.15/go.mod h1:NX3SzP+inril6yawo5CQXx8+fk145lPDC6pumgx0mVg=
 github.com/creack/pty v1.1.9 h1:uDmaGzcdjhF4i/plgjmEsriH11Y0o7RKapEf/LDaM3w=
 github.com/creack/pty v1.1.9/go.mod h1:oKZEueFk5CKHvIhNR5MUki03XCEU+Q6VDXinZuGJ33E=
 github.com/davecgh/go-spew v1.1.1 h1:vj9j/u1bqnvCEfJOwUhtlOARqs3+rkHYY13jYWTU97c=

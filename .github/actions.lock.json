@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-13T09:47:53.210Z",
+  "generated": "2026-12-18T04:52:01.755Z",
   "actions": {
     "step-security/harden-runner": [
       {
@@ -42,9 +42,9 @@
     ],
     "jdx/mise-action": [
       {
-        "version": "7e2b3c3d1450331892809a84e22e30e3f52c1e92",
-        "sha": "7e2b3c3d1450331892809a84e22e30e3f52c1e92",
-        "integrity": "sha256-11574b6decd06eb31e3cf7d23defa72a2ac4900d21e934730defd3758085c2e2",
+        "version": "138657d3802327733c2c415677eb495ff96a46ca",
+        "sha": "138657d3802327733c2c415677eb495ff96a46ca",
+        "integrity": "sha256-4f239b85287793c06dcb996c9ac2f27f1fd48c2c704c5797127f105269141c70",
         "dependencies": []
       }
     ],
@@ -64,9 +64,9 @@
         "dependencies": []
       },
       {
-        "version": "915412ff23e8b7659517e607487dbeae018f2934",
-        "sha": "915412ff23e8b7659517e607487dbeae018f2934",
-        "integrity": "sha256-dbbf7b2243c4e825d5b92a823e5f46bc240cbeb3e50dd6a4782833b823d3f81b",
+        "version": "819595899d1cfe1cc8699600736abce75d59edb3",
+        "sha": "819595899d1cfe1cc8699600736abce75d59edb3",
+        "integrity": "sha256-e37aa483100aa050c91ae0883fce6a66d134e4163b572d4900eaf3ca982c7425",
         "dependencies": []
       }
     ],
@@ -263,9 +263,9 @@
     ],
     "chainguard-dev/actions/setup-gitsign": [
       {
-        "version": "c66754a60e304cf975e46082140547262fbe76f4",
-        "sha": "c66754a60e304cf975e46082140547262fbe76f4",
-        "integrity": "sha256-24ed677f6993c6b8f1b6d7cdc9eab72c52994b86afa77c462f1116e9e2cde185",
+        "version": "66cc166db82dbe7322a81f751e1208ec9ce7d96b",
+        "sha": "66cc166db82dbe7322a81f751e1208ec9ce7d96b",
+        "integrity": "sha256-9dbaa4b68897e13b02d4cdde4c6983fa5bb2069201f598732c9f7ea45569988e",
         "dependencies": []
       }
     ],

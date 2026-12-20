@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-18T04:52:01.755Z",
+  "generated": "2026-12-20T09:48:26.596Z",
   "actions": {
     "step-security/harden-runner": [
       {
@@ -86,9 +86,9 @@
     ],
     "reviewdog/action-actionlint": [
       {
-        "version": "21b0d2b49e827194ccb5d015624c00b5a84c093b",
-        "sha": "21b0d2b49e827194ccb5d015624c00b5a84c093b",
-        "integrity": "sha256-e8045ab264f6d6c4c25751de26cfe1e8b830864b909515459992b56c64e7a969",
+        "version": "63472f129a96809089d4399247e62e489ab2d3ec",
+        "sha": "63472f129a96809089d4399247e62e489ab2d3ec",
+        "integrity": "sha256-722bc7d896671026fe27ee0f1f6fe3d9c3bd62df1d87f1c597b5f170f3c2b5cb",
         "dependencies": []
       }
     ],

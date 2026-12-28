@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generated": "2026-12-24T06:52:33.367Z",
+  "generated": "2026-12-28T05:04:14.976Z",
   "actions": {
     "step-security/harden-runner": [
       {
-        "version": "a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
-        "sha": "a0aec960f8e7f7f2a0335a089fb53d28a4bedeab",
-        "integrity": "sha256-8e495cdafbac4203124213eb9451640e212277787dfc984beac0fca9aae2a065",
+        "version": "2729a7c62761011636927c1fdd6ae297c79cf96c",
+        "sha": "2729a7c62761011636927c1fdd6ae297c79cf96c",
+        "integrity": "sha256-a8185e351bd34dc2eb03b4e89440ae3e417787fac9dd6459a1cb104807705829",
         "dependencies": []
       }
     ],
@@ -86,9 +86,9 @@
     ],
     "reviewdog/action-actionlint": [
       {
-        "version": "63472f129a96809089d4399247e62e489ab2d3ec",
-        "sha": "63472f129a96809089d4399247e62e489ab2d3ec",
-        "integrity": "sha256-722bc7d896671026fe27ee0f1f6fe3d9c3bd62df1d87f1c597b5f170f3c2b5cb",
+        "version": "d45c560fb3782db3d1dfa463ee1922f9ece3efa5",
+        "sha": "d45c560fb3782db3d1dfa463ee1922f9ece3efa5",
+        "integrity": "sha256-4fa15a5b8f5bfb187ddbbc22a9a223ec5266dd15bbbc87b5072078fc5dbe6f52",
         "dependencies": []
       }
     ],
@@ -263,9 +263,9 @@
     ],
     "chainguard-dev/actions/setup-gitsign": [
       {
-        "version": "6c11b2df20bd863e112f1e122e2b2e07248e8464",
-        "sha": "6c11b2df20bd863e112f1e122e2b2e07248e8464",
-        "integrity": "sha256-24267f30888f96be4d7f4295f8931f761ba5153303ebeafc1ac19fffd1dddfc5",
+        "version": "eb10cf748eddaeeef43f501a721d60a34ab90e1a",
+        "sha": "eb10cf748eddaeeef43f501a721d60a34ab90e1a",
+        "integrity": "sha256-e29925469f80efc7e05d7cc2367f94ae065c4e930f401e9040b6c70801d328ef",
         "dependencies": []
       }
     ],

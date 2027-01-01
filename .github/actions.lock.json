@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-12-28T05:04:14.976Z",
+  "generated": "2027-01-01T06:46:12.804Z",
   "actions": {
     "step-security/harden-runner": [
       {
@@ -42,9 +42,9 @@
     ],
     "jdx/mise-action": [
       {
-        "version": "409a78585f16b1cb5a75497118d8054c35839b01",
-        "sha": "409a78585f16b1cb5a75497118d8054c35839b01",
-        "integrity": "sha256-8f6f0b3ac5645300d38d9739cd11a654edc33a7a9ece7d9adafcc8dea5dba847",
+        "version": "c722c743dbd892aaee8cd40b27c07c71f159aa28",
+        "sha": "c722c743dbd892aaee8cd40b27c07c71f159aa28",
+        "integrity": "sha256-7b9067cb283ed29b907da4b7bbc4aafd4f27f3b8a41b63779c3f3727f7b31eb3",
         "dependencies": []
       }
     ],
